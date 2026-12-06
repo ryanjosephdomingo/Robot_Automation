@@ -1,0 +1,9 @@
+cat > .gitignore << 'EOF'
+robotenv/
+__pycache__/
+*.pyc
+selenium-screenshot-*.png
+log.html
+output.xml
+report.html
+EOF
